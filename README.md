@@ -29,5 +29,5 @@ Menggunakan DBMS: **SQLite / MySQL** *(pilih salah satu)*
 ## 5. Cara Instalasi dan Menjalankan Aplikasi
 1. Clone repository ini:
    ```bash
-   git clone [https://github.com/username/uas-capstone-tui.git](https://github.com/username/uas-capstone-tui.git)
-   cd uas-capstone-tui
+   [git clone [https://github.com/username/uas-capstone-tui.git](https://github.com/username/uas-capstone-tui.git)
+   cd uas-capstone-tui](https://github.com/DEEOGIKK/uas-capstone-tui-kelompok-ogik)
