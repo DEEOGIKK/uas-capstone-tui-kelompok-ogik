@@ -20,11 +20,11 @@ Menggunakan DBMS: **SQLite / MySQL** *(pilih salah satu)*
    ![Screenshot Laporan](assets/screenshots/laporan.png)
 
 ## 4. Pembagian Tugas Anggota
-| Nama Anggota | NIM | Branch GitHub | Bagian yang Dikerjakan |
-| :--- | :--- | :--- | :--- |
-| Anggota 1 | ... | `fitur/database` | Perancangan ERD, `schema.sql`, `seed.sql`, `queries.sql` |
-| Anggota 2 | ... | `fitur/crud-utama` | Koneksi DB, CRUD Tabel 1 & 2, validasi input |
-| Anggota 3 | ... | `fitur/laporan-tui` | Menu TUI, fitur laporan JOIN/agregasi, `README.md` |
+| Nama Anggota               | NIM | Branch GitHub | Bagian yang Dikerjakan |
+| :------------------------- | :--------- | :------------------ | :------------------------------------------------------- |
+| I GEDE YOGI ADITYA PRATAMA | 2601010053 | `fitur/database`    | Perancangan ERD, `schema.sql`, `seed.sql`, `queries.sql` |
+| I PUTU WIRAGUNA CAHYANDIKA | 2601010037 | `fitur/crud-utama`  | Koneksi DB, CRUD Tabel 1 & 2, validasi input             |
+| I GEDE JUNIANTARA          | 2601010025 | `fitur/laporan-tui` | Menu TUI, fitur laporan JOIN/agregasi, `README.md`       |
 
 ## 5. Cara Instalasi dan Menjalankan Aplikasi
 1. Clone repository ini:
