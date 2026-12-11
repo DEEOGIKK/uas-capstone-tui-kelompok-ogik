@@ -102,5 +102,5 @@ Menampilkan agregasi jumlah sesi, total menit, dan konversi total jam belajar pe
 ### Langkah Instalasi & Menjalankan Program
 1. **Clone repository GitHub kelompok:**
    ```bash
-   [git clone [https://github.com/username/uas-capstone-tui.git](https://github.com/username/uas-capstone-tui.git)
-   cd uas-capstone-tui](https://github.com/DEEOGIKK/uas-capstone-tui-kelompok-ogik)
+   git clone https://github.com/DEEOGIKK/uas-capstone-tui-kelompok-ogik.git
+   cd uas-capstone-tui-kelompok-ogik
