@@ -87,14 +87,11 @@ Menampilkan agregasi jumlah sesi, total menit, dan konversi total jam belajar pe
 ---
 
 ## 4. Pembagian Tugas Anggota
-
-| Nama Anggota | NIM | Branch GitHub | Bagian yang Dikerjakan |
-| :--- | :--- | :--- | :--- |
-| **Unyil** (`I Gede Juniantara`) | `2601010025` | `dev-unyilantara` | Perancangan struktur data awal, penyusunan data sampel 10+ entri, dan kerangka antarmuka menu TUI (`src/main.py`) |
-| **Wira** (`I Putu Wiraguna Cahyandika`) | `2601010037` | `dev-wiraguna` | Implementasi skrip database (`schema.sql`, `seed.sql`, `queries.sql`), koneksi SQLite, modul CRUD & *search* (`src/db.py`), serta penyusunan dokumentasi proyek (`README.md`) dan tangkapan layar |
-| **Ogik** (`I Gede Yogi Aditya Pratama`) | `2601010053` | `dev-ogikkajaa` | Implementasi fitur *auto-lookup* NIM & Kode Matkul, integrasi sistem TUI dengan SQLite, validasi input, fitur laporan agregasi, pengelolaan *branch* & *Pull Request* GitHub, serta pembimbing penyusunan dokumentasi |
-
----
+| Nama Anggota               | NIM | Branch GitHub | Bagian yang Dikerjakan |
+| :------------------------- | :--------- | :------------------ | :------------------------------------------------------- |
+| I GEDE YOGI ADITYA PRATAMA | 2601010053 | `fitur/database`    | Perancangan ERD, `schema.sql`, `seed.sql`, `queries.sql` |
+| I PUTU WIRAGUNA CAHYANDIKA | 2601010037 | `fitur/crud-utama`  | Koneksi DB, CRUD Tabel 1 & 2, validasi input             |
+| I GEDE JUNIANTARA          | 2601010025 | `fitur/laporan-tui` | Menu TUI, fitur laporan JOIN/agregasi, `README.md`       |
 
 ## 5. Cara Instalasi dan Menjalankan Aplikasi
 
@@ -105,37 +102,5 @@ Menampilkan agregasi jumlah sesi, total menit, dan konversi total jam belajar pe
 ### Langkah Instalasi & Menjalankan Program
 1. **Clone repository GitHub kelompok:**
    ```bash
-   git clone https://github.com/DEEOGIKK/uas-capstone-tui-kelompok-ogik.git
-   cd uas-capstone-tui-kelompok-ogik
-   ```
-2. **Jalankan aplikasi utama:**
-   - **Windows (PowerShell / CMD):**
-     ```bash
-     python src/main.py
-     ```
-   - **macOS / Linux (Terminal):**
-     ```bash
-     python3 src/main.py
-     ```
-3. **Inisialisasi Database Otomatis:**
-   Saat pertama kali dijalankan, program akan otomatis mengecek keberadaan `database/studylog.db`. Jika belum tersedia, fungsi `init_db()` akan mengeksekusi `database/schema.sql` dan `database/seed.sql` secara otomatis sehingga database siap digunakan dengan data awal.
-
----
-
-## 6. Struktur Direktori Proyek
-
-```text
-uas-capstone-tui/
-├── assets/
-│   └── screenshots/          # Dokumentasi tangkapan layar seluruh fitur TUI
-├── database/
-│   ├── schema.sql            # DDL CREATE TABLE 3 tabel berelasi + constraints
-│   ├── seed.sql              # DML INSERT data sampel (>= 10 baris/tabel)
-│   ├── queries.sql           # Kumpulan query JOIN, GROUP BY, dan pencarian
-│   └── studylog.db           # File database SQLite aktif (auto-generated)
-├── src/
-│   ├── db.py                 # Koneksi SQLite, parameterized query CRUD, lookup & laporan
-│   └── main.py               # Antarmuka utama TUI, navigasi menu & validasi input
-├── .gitignore                # Daftar file/folder yang dikecualikan dari Git
-└── README.md                 # Laporan proyek resmi UAS
-```
+   [git clone [https://github.com/username/uas-capstone-tui.git](https://github.com/username/uas-capstone-tui.git)
+   cd uas-capstone-tui](https://github.com/DEEOGIKK/uas-capstone-tui-kelompok-ogik)
