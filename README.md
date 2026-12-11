@@ -104,3 +104,4 @@ Menampilkan agregasi jumlah sesi, total menit, dan konversi total jam belajar pe
    ```bash
    git clone https://github.com/DEEOGIKK/uas-capstone-tui-kelompok-ogik.git
    cd uas-capstone-tui-kelompok-ogik
+   python src/main.py
