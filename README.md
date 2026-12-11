@@ -91,8 +91,8 @@ Menampilkan agregasi jumlah sesi, total menit, dan konversi total jam belajar pe
 | Nama Anggota | NIM | Branch GitHub | Bagian yang Dikerjakan |
 | :--- | :--- | :--- | :--- |
 | **Unyil** (`I Gede Juniantara`) | `2601010025` | `dev-unyilantara` | Perancangan struktur data awal, penyusunan data sampel 10+ entri, dan kerangka antarmuka menu TUI (`src/main.py`) |
-| **Wira** (`I Putu Wiraguna Cahyandika`) | `2601010037` | `dev-wiraguna` | Implementasi skrip database (`schema.sql`, `seed.sql`, `queries.sql`), koneksi SQLite, fitur *auto-lookup*, *search*, dan modul CRUD (`src/db.py`) |
-| **Ogik** (`I Gede Yogi Aditya Pratama`) | `2601010053` | `dev-ogikkajaa` | Integrasi sistem TUI dengan SQLite, validasi input, fitur laporan agregasi, pengelolaan *branch* & *Pull Request* GitHub, serta dokumentasi `README.md` |
+| **Wira** (`I Putu Wiraguna Cahyandika`) | `2601010037` | `dev-wiraguna` | Implementasi skrip database (`schema.sql`, `seed.sql`, `queries.sql`), koneksi SQLite, modul CRUD & *search* (`src/db.py`), serta penyusunan dokumentasi proyek (`README.md`) dan tangkapan layar |
+| **Ogik** (`I Gede Yogi Aditya Pratama`) | `2601010053` | `dev-ogikkajaa` | Implementasi fitur *auto-lookup* NIM & Kode Matkul, integrasi sistem TUI dengan SQLite, validasi input, fitur laporan agregasi, pengelolaan *branch* & *Pull Request* GitHub, serta pembimbing penyusunan dokumentasi |
 
 ---
 
