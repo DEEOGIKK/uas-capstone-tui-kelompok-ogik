@@ -90,9 +90,9 @@ Menampilkan agregasi jumlah sesi, total menit, dan konversi total jam belajar pe
 
 | Nama Anggota | NIM | Branch GitHub | Bagian yang Dikerjakan |
 | :--- | :--- | :--- | :--- |
-| **Unyil** (`unyilantara`) | `279801` | `dev-unyilantara` | Perancangan struktur data awal, penyusunan data sampel 10+ entri, dan kerangka antarmuka menu TUI (`src/main.py`) |
-| **Wira** (`wiraguna`) | `279812` | `dev-wiraguna` | Implementasi skrip database (`schema.sql`, `seed.sql`, `queries.sql`), koneksi SQLite, fitur *auto-lookup*, *search*, dan modul CRUD (`src/db.py`) |
-| **Ogik** (`ogikaja`) | `279838` | `dev-ogikkajaa` | Integrasi sistem TUI dengan SQLite, validasi input, fitur laporan agregasi, pengelolaan *branch* & *Pull Request* GitHub, serta dokumentasi `README.md` |
+| **Unyil** (`unyilantara`) | `2601010025` | `dev-unyilantara` | Perancangan struktur data awal, penyusunan data sampel 10+ entri, dan kerangka antarmuka menu TUI (`src/main.py`) |
+| **Wira** (`wiraguna`) | `2601010037` | `dev-wiraguna` | Implementasi skrip database (`schema.sql`, `seed.sql`, `queries.sql`), koneksi SQLite, fitur *auto-lookup*, *search*, dan modul CRUD (`src/db.py`) |
+| **Ogik** (`ogikaja`) | `2601010053` | `dev-ogikkajaa` | Integrasi sistem TUI dengan SQLite, validasi input, fitur laporan agregasi, pengelolaan *branch* & *Pull Request* GitHub, serta dokumentasi `README.md` |
 
 ---
 
